@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect id="bg" width="512" height="512" rx="112" fill="#ff6a1a"/>
+  <g id="art" stroke-linecap="round" stroke-linejoin="round">
+    <!-- speed lines -->
+    <path d="M34 196H86M22 250H100M40 304H84" stroke="#fff" stroke-width="16" fill="none"/>
+    <path d="M66 436H196M232 436H446" stroke="#fff" stroke-width="12" fill="none" opacity=".7"/>
+
+    <!-- wheels -->
+    <g fill="#fff" stroke="#14213d" stroke-width="26">
+      <circle cx="162" cy="374" r="46"/>
+      <circle cx="404" cy="374" r="46"/>
+    </g>
+    <g fill="#14213d"><circle cx="162" cy="374" r="12"/><circle cx="404" cy="374" r="12"/></g>
+
+    <!-- scooter -->
+    <path d="M404 374L368 244" stroke="#14213d" stroke-width="18" fill="none"/>
+    <path d="M104 344C104 300 134 282 176 282H262C276 282 282 292 280 306L274 346H330L358 244C364 226 394 228 396 248C400 280 416 306 446 330C456 340 450 352 436 350C400 336 366 344 348 380C344 388 338 392 328 392H228C220 350 196 322 162 322C140 322 118 330 104 344Z" fill="#fff" stroke="#14213d" stroke-width="10"/>
+    <path d="M170 276H266" stroke="#14213d" stroke-width="20" fill="none"/>
+    <path d="M348 220L388 214" stroke="#14213d" stroke-width="18" fill="none"/>
+
+    <!-- rear rack -->
+    <path d="M104 268H214M132 268L146 288M196 268L190 288" stroke="#14213d" stroke-width="13" fill="none"/>
+
+    <!-- carton on the rear rack -->
+    <g transform="rotate(-6 150 204)">
+      <rect x="92" y="146" width="122" height="112" rx="10" fill="#f2bd74" stroke="#14213d" stroke-width="10"/>
+      <path d="M139 151H167V196L153 186L139 196Z" fill="#b9762f"/>
+      <path d="M112 232H146M112 214H128" stroke="#14213d" stroke-width="9" fill="none"/>
+    </g>
+
+    <!-- rider: leaning into the dash -->
+    <path d="M236 262L322 282L306 346H334" stroke="#14213d" stroke-width="34" fill="none"/>
+    <path d="M234 258L300 174" stroke="#14213d" stroke-width="62" fill="none"/>
+    <path d="M296 190L322 234L366 218" stroke="#14213d" stroke-width="26" fill="none"/>
+    <path d="M296 190L322 234L366 218" stroke="#fff" stroke-width="8" fill="none"/>
+
+    <!-- helmet -->
+    <circle cx="338" cy="116" r="50" fill="#fff" stroke="#14213d" stroke-width="12"/>
+    <path d="M340 106H388C391 118 389 130 384 138H352C342 132 338 120 340 106Z" fill="#14213d"/>
+    <path d="M298 100C306 84 320 76 338 76" stroke="#ff6a1a" stroke-width="12" fill="none"/>
+  </g>
+</svg>

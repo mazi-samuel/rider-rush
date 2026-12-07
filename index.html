@@ -3,15 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
-<title>Routag Delivery Challenge</title>
+<title>Dispatch Rush: Delivery Hustle</title>
 <meta name="description" content="Logistics games: quiz, rider rush, word match, pack it and route planner.">
 <meta name="theme-color" content="#f3f6fc" id="metaTheme">
-<script>try{var t=JSON.parse(localStorage.getItem('routag_theme'));document.documentElement.dataset.theme=t==='dark'?'dark':'light'}catch(e){document.documentElement.dataset.theme='light'}</script>
+<script>try{var t=JSON.parse(localStorage.getItem('dr_theme'));document.documentElement.dataset.theme=t==='dark'?'dark':'light'}catch(e){document.documentElement.dataset.theme='light'}</script>
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="Routag">
+<meta name="apple-mobile-web-app-title" content="Dispatch Rush">
 <link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/svg+xml" href="icons/logo.svg">
 <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <style>
@@ -41,7 +42,9 @@ button{font:inherit;color:inherit;cursor:pointer;border:0}
   background:radial-gradient(1200px 700px at 80% -10%,var(--glow) 0,transparent 60%),var(--bg);overflow:auto}
 .screen.active{display:flex}
 .brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.14em;color:var(--accent)}
-.brand i{font-style:normal;background:var(--accent);color:#fff;border-radius:8px;padding:2px 9px;letter-spacing:0}
+.brand{white-space:nowrap}
+.brand img{width:34px;height:34px;flex:none}
+#home .brand img{width:clamp(40px,calc(8*var(--vh,1vh)),76px);height:auto}
 h1{margin:.2em 0 .1em;font-size:clamp(30px,calc(6*var(--vh,1vh)),64px);line-height:1.05}
 h1 span{color:var(--accent)}
 .sub{color:var(--muted);font-size:clamp(14px,calc(2.2*var(--vh,1vh)),22px);margin:0 0 clamp(10px,calc(2*var(--vh,1vh)),24px)}
@@ -241,6 +244,7 @@ canvas{width:100%;height:100%;object-fit:contain;touch-action:none;border-radius
 .tile{flex:1 1 0;min-height:0;max-height:84px}
 .tile.term{overflow-wrap:anywhere}
 .tile.def{overflow-wrap:anywhere}
+@media (max-width:760px){.topbar .brand span{display:none}}
 @media (max-width:520px){
   .topbar{gap:6px}.topbar .brand span{display:none}
   .pill{padding:.3em .7em;font-size:13px}
@@ -281,8 +285,8 @@ canvas{width:100%;height:100%;object-fit:contain;touch-action:none;border-radius
 <!-- HOME -->
 <section id="home" class="screen active">
   <div class="hhead">
-    <div class="brand"><i>R</i><span id="brandName">ROUTAG</span></div>
-    <h1>Delivery <span>Challenge</span></h1>
+    <div class="brand"><img src="icons/logo.svg" alt="" width="34" height="34"><span id="brandName">DISPATCH RUSH</span></div>
+    <h1>Delivery <span>Hustle</span></h1>
   </div>
   <p class="sub">Test your logistics brain, then race the clock as a delivery rider. Top players win merch!</p>
   <div class="modes">
@@ -307,7 +311,7 @@ canvas{width:100%;height:100%;object-fit:contain;touch-action:none;border-radius
 <!-- QUIZ -->
 <section id="quiz" class="screen">
   <div class="topbar">
-    <div class="brand"><i>R</i><span class="bn">ROUTAG</span></div>
+    <div class="brand"><img src="icons/logo.svg" alt="" width="34" height="34"><span class="bn">DISPATCH RUSH</span></div>
     <div class="pill" id="qCount">Q 1/10</div>
     <div class="pill" id="qScore">0 pts</div>
   </div>
@@ -345,7 +349,7 @@ canvas{width:100%;height:100%;object-fit:contain;touch-action:none;border-radius
 <!-- WORD MATCH -->
 <section id="match" class="screen">
   <div class="topbar">
-    <div class="brand"><i>R</i><span class="bn">ROUTAG</span></div>
+    <div class="brand"><img src="icons/logo.svg" alt="" width="34" height="34"><span class="bn">DISPATCH RUSH</span></div>
     <div class="pill" id="mCount">0 matched</div>
     <div class="pill" id="mScore">0 pts</div>
     <div class="pill" id="mTime">75s</div>
@@ -363,7 +367,7 @@ canvas{width:100%;height:100%;object-fit:contain;touch-action:none;border-radius
 <!-- PACK IT -->
 <section id="pack" class="screen">
   <div class="topbar">
-    <div class="brand"><i>R</i><span class="bn">ROUTAG</span></div>
+    <div class="brand"><img src="icons/logo.svg" alt="" width="34" height="34"><span class="bn">DISPATCH RUSH</span></div>
     <div class="pill" id="pCount">🛵 0 dispatched</div>
     <div class="pill" id="pScore">0 pts</div>
     <div class="pill" id="pTime">90s</div>
@@ -383,7 +387,7 @@ canvas{width:100%;height:100%;object-fit:contain;touch-action:none;border-radius
 <!-- ROUTE PLANNER -->
 <section id="route" class="screen">
   <div class="topbar">
-    <div class="brand"><i>R</i><span class="bn">ROUTAG</span></div>
+    <div class="brand"><img src="icons/logo.svg" alt="" width="34" height="34"><span class="bn">DISPATCH RUSH</span></div>
     <div class="pill" id="rtRound">Route 1/5</div>
     <div class="pill" id="rtScore">0 pts</div>
     <div class="pill" id="rtTime">25s</div>
@@ -405,7 +409,7 @@ canvas{width:100%;height:100%;object-fit:contain;touch-action:none;border-radius
 <!-- END -->
 <section id="end" class="screen end">
   <div class="center">
-    <div class="brand" style="justify-content:center"><i>R</i><span class="bn">ROUTAG</span></div>
+    <div class="brand" style="justify-content:center"><img src="icons/logo.svg" alt="" width="34" height="34"><span class="bn">DISPATCH RUSH</span></div>
     <h1 id="eTitle">Time's up!</h1>
     <div class="big" id="eBig">0</div>
     <div class="lbl" id="eLbl"></div>
@@ -434,7 +438,7 @@ setVh(); addEventListener('resize', setVh); addEventListener('orientationchange'
 
 /* ============ CONFIG: edit freely ============ */
 const CONFIG = {
-  brand: 'ROUTAG',
+  brand: 'DISPATCH RUSH',
   riderSeconds: 60,
   quizQuestions: 10,
   quizSeconds: 15,
@@ -496,7 +500,7 @@ const QUESTIONS = [
   { q:'What is a "milk run"?', a:['A fixed route collecting from several suppliers or stops','A dairy-only delivery','A same-day express service','A route with no stops'], e:'Milk runs consolidate pickups to avoid many half-empty trips.' },
   { q:'Which network model routes parcels through a central point to regional branches?', a:['Hub-and-spoke','Point-to-point','Zig-zag','Open-loop'], e:'Hub-and-spoke concentrates sorting in one place, then fans out.' },
   { q:'What does OTIF measure?', a:['Deliveries On Time and In Full','Orders Tracked In Fleet','Online Tracking Interface Fee','Orders Taken In February'], e:'OTIF is a core service metric: right goods, right quantity, right time.' },
-  { q:'The "Vehicle Routing Problem" is about…', a:['Finding the best routes for a fleet serving many customers','Choosing a vehicle colour','Fixing a broken route','Registering vehicles'], e:'It is the classic puzzle behind route-planning software like Routag.' },
+  { q:'The "Vehicle Routing Problem" is about…', a:['Finding the best routes for a fleet serving many customers','Choosing a vehicle colour','Fixing a broken route','Registering vehicles'], e:'It is the classic puzzle behind route-planning software.' },
   // Delivery brand trivia bank
   { q:'What does COD mean in delivery?', a:['Cash on Delivery','Collection on Demand','Courier on Duty','Cargo on Dock'], e:'The customer pays when the order arrives.' },
   { q:'Which is usually a fast way to deliver a small package across busy Lagos roads?', a:['Motorcycle dispatch','Container ship','Train cargo','Cargo plane'], e:'Bikes weave through traffic that stalls bigger vehicles.' },
@@ -555,7 +559,7 @@ function show(id) {
 function tierFor(tiers, v) { return tiers.find(t => v >= t.min); }
 
 /* ============ LEADERBOARD ============ */
-const LB_KEYS = { rider: 'routag_lb_rider', quiz: 'routag_lb_quiz', match: 'routag_lb_match', pack: 'routag_lb_pack', route: 'routag_lb_route' };
+const LB_KEYS = { rider: 'dr_lb_rider', quiz: 'dr_lb_quiz', match: 'dr_lb_match', pack: 'dr_lb_pack', route: 'dr_lb_route' };
 function addScore(kind, name, score) {
   const lb = store.get(LB_KEYS[kind], []);
   const entry = { name: name || 'Guest', score, ts: Date.now() };
@@ -1444,7 +1448,7 @@ function applyTheme(t, save) {
   $('theme').textContent = t === 'dark' ? '☀️' : '🌙';
   $('theme').title = t === 'dark' ? 'Switch to light mode' : 'Switch to dark mode';
   $('metaTheme').content = t === 'dark' ? '#0b1220' : '#f3f6fc';
-  if (save) store.set('routag_theme', t);
+  if (save) store.set('dr_theme', t);
   if (RT && $('route').classList.contains('active')) rtDraw();
   if (R && phase !== 'play' && $('rider').classList.contains('active')) drawRider(performance.now());
 }
